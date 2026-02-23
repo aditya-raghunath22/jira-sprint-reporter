@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+jira_sprint_reporter.log
+jira_sprint_reporter_cron.log
+jira_sprint_reporter.error.log
+
+# Credentials - IMPORTANT: Never commit these!
+.jira.d/
+.google_drive_token.pickle
+.jira_sprint_reporter_last_run
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google credentials
+*credentials*.json
+token.pickle
